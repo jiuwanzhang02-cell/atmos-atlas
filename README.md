@@ -1,116 +1,99 @@
-## Explore the atlas
+# 我从 591 篇论文里选了 815 张图，做了一个大气科学图库
 
-[**Atmos Atlas**](https://atmos-atlas-zyd.smoky-tune-7022.chatgpt.site/) brings together published figures, definitions and research methods for atmospheric science. Start with a figure, check how the authors define an event, then work through the equations behind the analysis.
+准备组会时，有没有遇到过这种情况？脑子里已经有了图的样子，却想不起在哪篇论文里见过。
 
-[Gallery](https://atmos-atlas-zyd.smoky-tune-7022.chatgpt.site/#home) · [Definitions](https://atmos-atlas-zyd.smoky-tune-7022.chatgpt.site/#definitions) · [Methods](https://atmos-atlas-zyd.smoky-tune-7022.chatgpt.site/#methods)
+比如，你想讲亚洲热浪的传播。图上最好有流函数异常作底色，有箭头表示波作用通量，还能并排对比两类热浪。可在文献库里搜“热浪”，翻了十几篇，看到的多是气温分布图。
 
-### 1. Gallery
+于是我做了 **Atmos Atlas**，一个可以按“研究什么”和“怎么画”一起找图的大气科学网站。碰到不熟悉的指数，或者想弄明白图里的箭头怎么算，还可以接着查定义、看公式。
 
-The [figure gallery](https://atmos-atlas-zyd.smoky-tune-7022.chatgpt.site/#home) contains **815 figures from 591 papers across 17 journals** in this repository snapshot.
+[打开 Atmos Atlas](https://jiuwanzhang02-cell.github.io/atmos-atlas/)　·　[论文图库](https://jiuwanzhang02-cell.github.io/atmos-atlas/#home)　·　[术语定义](https://jiuwanzhang02-cell.github.io/atmos-atlas/#definitions)　·　[研究方法](https://jiuwanzhang02-cell.github.io/atmos-atlas/#methods)
 
-- **Find a physical process.** Choose among 24 topics, including heatwaves, drought, precipitation, monsoons, tropical cyclones and atmospheric circulation.
-- **Choose a way to visualize it.** Combine a topic with one of 22 formats, including EOF maps, wave activity flux diagrams, Hovmöller diagrams, vertical sections and time series.
-- **Trace a figure to its source.** Filter by publisher or journal, or search for an author, keyword or DOI. Open a figure to zoom in, read the available caption or notes, and follow the DOI to the paper.
-- **Study the colours.** Copy approximate HEX values sampled from the image or try a suggested sequential, diverging or categorical palette. Save figures to revisit in the same browser.
+## 01　找图时，试试把两个条件放在一起
 
-**Try it yourself.** Select `Heatwaves` under Topic and `Wave activity flux` under Format. In the figure by Wang et al. below, compare the direction of the arrows with the positions of the shaded circulation anomalies.
+网站界面是英文的。打开 Gallery，在 **Topic（研究主题）** 里选 Heatwaves，再到 **Format（图件形式）** 里选 Wave activity flux，就能找到下面这张图。
 
-| Rossby wave activity during heatwaves | Spatial patterns of drought recovery |
-| :---: | :---: |
-| [![Wave activity flux and streamfunction anomalies](docs/PMC12095606-4.jpg)](https://doi.org/10.1038/s41467-025-60104-w) | [![Spatial patterns of drought recovery in the Northern Hemisphere](docs/s41558-022-01584-2-2.jpg)](https://doi.org/10.1038/s41558-022-01584-2) |
-| [Wang et al. (2025), *Nature Communications*, Fig. 4](https://doi.org/10.1038/s41467-025-60104-w) | [Li et al. (2023), *Nature Climate Change*, Fig. 2](https://doi.org/10.1038/s41558-022-01584-2) |
+![两类亚洲热浪的流函数扰动和波作用通量](docs/PMC12095606-4.jpg)
 
-Both figures are shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The second image was converted to JPEG. Select either image to read the paper.
+> Wang 等（2025），Nature Communications，图 4。原图未改动。[查看论文](https://doi.org/10.1038/s41467-025-60104-w) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
-#### Journals in the gallery
+这张图值得借鉴的地方，是它把两个问题安排在了两个方向上。
 
-The table counts distinct papers by DOI. A paper can contribute several figures. Use the search terms below to narrow the gallery to a journal.
+**横着看，两类热浪有什么不同？** 左列是传播型热浪，右列是原地维持型热浪。底色表示 300 hPa 流函数扰动，箭头表示水平波作用通量。
 
-| Journal | Search term | Papers | Figures |
-| --- | --- | ---: | ---: |
-| Nature Communications | `NC` | 153 | 213 |
-| Science Advances | `SA` | 50 | 87 |
-| [Nature Climate Change](https://atmos-atlas-zyd.smoky-tune-7022.chatgpt.site/#home/ncc) | `NCC` | 38 | 72 |
-| [Nature Geoscience](https://atmos-atlas-zyd.smoky-tune-7022.chatgpt.site/#home/ngeo) | `NGEO` | 40 | 65 |
-| [Nature Water](https://atmos-atlas-zyd.smoky-tune-7022.chatgpt.site/#home/nwater) | `NWATER` | 20 | 47 |
-| Climate Dynamics | `CD` | 44 | 47 |
-| Geophysical Research Letters | `GRL` | 42 | 45 |
-| Journal of Climate | `JC` | 35 | 40 |
-| [Proceedings of the National Academy of Sciences](https://atmos-atlas-zyd.smoky-tune-7022.chatgpt.site/#home/pnas) | `PNAS` | 39 | 39 |
-| Journal of Geophysical Research: Atmospheres | `JGRA` | 36 | 38 |
-| npj Climate and Atmospheric Science | `npj` | 26 | 37 |
-| Communications Earth & Environment | `CEE` | 11 | 22 |
-| Atmospheric Research | `AR` | 21 | 21 |
-| Atmospheric Chemistry and Physics | `ACP` | 19 | 19 |
-| iScience | `iScience` | 7 | 12 |
-| Environmental Research Letters | `ERL` | 9 | 9 |
-| One Earth | `One Earth` | 1 | 2 |
-| **Total** | | **591** | **815** |
+**竖着看，接下来几天发生了什么？** 从上往下，依次是起始点气温达到峰值的当天、两天后和四天后。比较左右两列的后两行，就能看出传播路径附近的箭头有何差别。
 
-### 2. Definitions
+下次要同时展示“两个试验”和“三个时次”，也可以试试这个排法。把试验放在不同列，把时次放在不同行，读者就知道该往哪里看。
 
-The [reference library](https://atmos-atlas-zyd.smoky-tune-7022.chatgpt.site/#definitions) contains **210 entries**. Search by name or acronym, or browse three collections.
+图库目前支持 **24 个主题和 22 种图件形式**。想看某个模态的空间结构，可以选 EOF。想看降水带随时间如何移动，可以选 Hovmöller。打开图件还能放大看细节、查图注和 DOI，或收藏到当前浏览器。
 
-| Collection | What you can look up |
-| --- | --- |
-| **144 indices** | Calculation regions, input variables, sign conventions and data sources. Browse atmospheric, oceanic, coupled ocean–atmosphere, hydroclimate and extremes, or solar indices. |
-| **20 extreme events** | Thresholds, minimum durations and examples for [heatwaves](https://atmos-atlas-zyd.smoky-tune-7022.chatgpt.site/#definitions/heatwave), [cold waves](https://atmos-atlas-zyd.smoky-tune-7022.chatgpt.site/#definitions/cold), [flash droughts](https://atmos-atlas-zyd.smoky-tune-7022.chatgpt.site/#definitions/flashdrought), [wildfires](https://atmos-atlas-zyd.smoky-tune-7022.chatgpt.site/#definitions/wildfire) and [hydroclimate whiplash](https://atmos-atlas-zyd.smoky-tune-7022.chatgpt.site/#definitions/whiplash). |
-| **46 concepts** | Physical and statistical quantities such as [geopotential height](https://atmos-atlas-zyd.smoky-tune-7022.chatgpt.site/#definitions/geoheight), [Rossby waves](https://atmos-atlas-zyd.smoky-tune-7022.chatgpt.site/#definitions/rossby) and [principal components](https://atmos-atlas-zyd.smoky-tune-7022.chatgpt.site/#definitions/pc), with links to related methods. |
+遇到喜欢的配色，点 **Figure colours** 下的色块就能复制 HEX 色值。这里的颜色从图片中近似提取。下方的 Suggested palette 还提供连续、发散和分类三类配色建议。
 
-**Compare two conventions.** The [North Atlantic Oscillation](https://atmos-atlas-zyd.smoky-tune-7022.chatgpt.site/#definitions/nao) can be measured using pressure differences between stations. The [NAO index entry](https://atmos-atlas-zyd.smoky-tune-7022.chatgpt.site/#definitions/idx70) also describes a spatial pattern derived from 500 hPa heights. Check which version a paper uses before comparing time series.
+## 图库收录了哪些期刊？
 
-### 3. Methods
+目前 GitHub 版共收录 **17 本期刊、591 篇论文、815 张图**。可以按期刊筛选，也可以在搜索框里输入 JC、CD、JGRA、ERL 等缩写。
 
-The [methods library](https://atmos-atlas-zyd.smoky-tune-7022.chatgpt.site/#methods) covers **13 methods and 33 equations**. Each guide explains the variables, calculation steps and assumptions, with references and equations you can copy as LaTeX.
+**气象与气候专业期刊**
 
-| Research question | Methods |
-| --- | --- |
-| How much did a forcing contribute to an observed change or event? | [Optimal fingerprinting](https://atmos-atlas-zyd.smoky-tune-7022.chatgpt.site/#methods/fingerprint) and [probabilistic event attribution](https://atmos-atlas-zyd.smoky-tune-7022.chatgpt.site/#methods/event) |
-| Which patterns explain the most variability, and when are they active? | [EOF analysis](https://atmos-atlas-zyd.smoky-tune-7022.chatgpt.site/#methods/eof) and [continuous wavelet transforms](https://atmos-atlas-zyd.smoky-tune-7022.chatgpt.site/#methods/wavelet) |
-| How does a disturbance propagate? | [Takaya–Nakamura wave activity flux](https://atmos-atlas-zyd.smoky-tune-7022.chatgpt.site/#methods/tn) and [Hovmöller diagrams](https://atmos-atlas-zyd.smoky-tune-7022.chatgpt.site/#methods/hov) |
-| Where does the moisture for precipitation come from? | [Integrated vapour transport and convergence](https://atmos-atlas-zyd.smoky-tune-7022.chatgpt.site/#methods/moisture) and the [column moisture budget](https://atmos-atlas-zyd.smoky-tune-7022.chatgpt.site/#methods/budget) |
-| How do fields differ between events or vary together? | [Climatological anomalies](https://atmos-atlas-zyd.smoky-tune-7022.chatgpt.site/#methods/standardize), [composites](https://atmos-atlas-zyd.smoky-tune-7022.chatgpt.site/#methods/composite), [Pearson correlation](https://atmos-atlas-zyd.smoky-tune-7022.chatgpt.site/#methods/corr) and [ordinary least squares](https://atmos-atlas-zyd.smoky-tune-7022.chatgpt.site/#methods/regression) |
-| How closely does a model reproduce an observed pattern? | [Taylor diagrams](https://atmos-atlas-zyd.smoky-tune-7022.chatgpt.site/#methods/taylor) |
+Journal of Climate、Climate Dynamics、Geophysical Research Letters、Journal of Geophysical Research: Atmospheres、Atmospheric Research、Environmental Research Letters、Atmospheric Chemistry and Physics。
 
-**Try the interactive examples.** Change the number of EOF modes to see how much variance they retain. In optimal fingerprinting, switch between confidence intervals to see why detecting a signal and testing its simulated amplitude are separate questions.
+**Nature 系列期刊**
 
-<details>
-<summary>Run locally, inspect the source or deploy to GitHub Pages</summary>
+[Nature Climate Change](https://jiuwanzhang02-cell.github.io/atmos-atlas/#home/ncc)、[Nature Geoscience](https://jiuwanzhang02-cell.github.io/atmos-atlas/#home/ngeo)、[Nature Water](https://jiuwanzhang02-cell.github.io/atmos-atlas/#home/nwater)、Nature Communications、Communications Earth & Environment、npj Climate and Atmospheric Science。
 
-## Run locally
+**综合与交叉学科期刊**
 
-```bash
-git clone https://github.com/jiuwanzhang02-cell/atmos-atlas.git
-cd atmos-atlas
-python3 -m http.server 8000 --directory docs --bind 127.0.0.1
-```
+[PNAS](https://jiuwanzhang02-cell.github.io/atmos-atlas/#home/pnas)、Science Advances、One Earth、iScience。
 
-Open [localhost:8000](http://127.0.0.1:8000/). The site uses static HTML, CSS and JavaScript with bundled KaTeX. No build step or API key is required.
+## 02　连续热了 5 天，为什么统计结果会是 0？
 
-## Repository guide
+假设某地连续 5 天的日最高气温都超过了当地对应日历日的第 90 百分位，这段时间的前一天和后一天都没超过。这算不算一次热浪？
 
-| Path | Contents |
-| --- | --- |
-| [docs/](docs/) | Website, figures, styles and browser scripts |
-| [docs/data.js](docs/data.js) | Figure metadata, DOIs, source URLs and licence records |
-| [docs/entries.js](docs/entries.js) | Definitions, climate indices and extreme events |
-| [docs/library.js](docs/library.js) | Methods, equations and bibliography |
-| [weekly.py](weekly.py) and [sources.py](sources.py) | Literature discovery, reviewed imports and gallery checks |
+打开 Definitions，先搜 [Heatwave（热浪）](https://jiuwanzhang02-cell.github.io/atmos-atlas/#definitions/heatwave)。如果采用连续至少 3 天超过上述阈值的研究定义，这 5 天就构成了 **1 次热浪**。
 
-## Publish on GitHub Pages
+再搜 [WSDI（暖持续期指数）](https://jiuwanzhang02-cell.github.io/atmos-atlas/#definitions/wsdi)。它要求至少连续 6 天超过阈值，统计的是一年中落在这类持续暖期内的总天数。于是，同样这 5 天，对 WSDI 的贡献是 **0 天**。
 
-In **Settings → Pages**, choose **Deploy from a branch**, select your default branch and **/docs**, then save. Keep the folder structure intact. Only the contents of docs are served.
+> 读极端事件的图，我会先核对三件事。用什么变量？连续几天才算？纵轴数的是事件次数，还是天数？
 
-</details>
+[定义库](https://jiuwanzhang02-cell.github.io/atmos-atlas/#definitions)里有 210 个词条，分成三类。
 
-## Credits and reuse
+**Indices｜144 个指数**　按大气、海洋、海气耦合、水文气候与极端事件、太阳活动分类。比如查 [NAO](https://jiuwanzhang02-cell.github.io/atmos-atlas/#definitions/nao)，可以对照站点气压差和高度场空间模态的算法，看看手头的指数是哪一种。
 
-See the paper DOI, authors, figure number, original link and licence in each figure's details and in docs/data.js. Cite the paper and figure, link to [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) where applicable and describe modifications. Check individual credit lines for exceptions. Some images have been extracted from PDFs or converted to JPEG. Website code and third-party materials have separate rights.
+**Extremes｜20 个极端事件相关词条**　从热浪、寒潮、暴雨，到骤旱、野火、旱涝急转和复合热旱，重点说明判据、阈值和时间窗口。
 
-KaTeX is bundled with its [licence](docs/math/LICENSE). Gallery design inspired by [SCI Figure Gallery](https://github.com/Chutj/sci-figure-gallery).
+**Concepts｜46 个基础概念**　从距平、主成分到位涡和罗斯贝波。碰到不熟悉的术语，可以顺着相关条目继续读。
 
-## Weekly gallery updates
+## 03　EOF 图上方的百分数，能直接相加吗？
 
-**Every Monday at 09:00 Beijing time (UTC+8)**, the [live atlas](https://atmos-atlas-zyd.smoky-tune-7022.chatgpt.site/#home) automatically checks for new papers and adds selected figures. The review considers scientific relevance, readability, source attribution, reuse permissions and duplicates. If no figure meets the criteria, the collection stays unchanged that week.
+下面这张图研究的是非洲萨赫勒地区的降水。看第二行的观测结果，左图 C 标着 49.57%，右图 D 标着 8.13%。两个数加起来，代表什么？
 
-The weekly schedule updates the live website. This GitHub repository is a separate snapshot and does not automatically receive those additions.
+![萨赫勒降水的前两个 EOF 模态](docs/PMC12366705-2.jpg)
+
+> Wane 等（2025），Science Advances，图 2。原图未改动。[查看论文](https://doi.org/10.1126/sciadv.adu5415) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+C 和 D 是对同一份观测资料做 EOF 分析得到的前两个模态。两者合计解释了这份降水场 **57.70% 的方差**。到了第三行，资料换成了历史模拟，计算百分比时用到的总方差也变了，所以不能把两行的数字累加起来。
+
+在 Methods 里打开 [EOF 分析](https://jiuwanzhang02-cell.github.io/atmos-atlas/#methods/eof)，可以从距平矩阵和面积权重开始，一步步看到空间模态、时间系数和方差贡献率是怎么算的。拖动示例中的滑块，还能看到多保留一个模态，累计解释方差会增加多少。
+
+如果你想弄懂第一张热浪图里的箭头，可以查 [Takaya–Nakamura 波作用通量](https://jiuwanzhang02-cell.github.io/atmos-atlas/#methods/tn)。如果你在做气候变化检测与归因，可以打开 [最优指纹法](https://jiuwanzhang02-cell.github.io/atmos-atlas/#methods/fingerprint)，切换几组置信区间，看看“能否检测到信号”和“模拟幅度是否与观测相容”有什么区别。
+
+[方法库](https://jiuwanzhang02-cell.github.io/atmos-atlas/#methods)目前收录 **13 种方法、33 组公式**，附有计算步骤、适用条件和参考文献。公式可以直接复制成 LaTeX，方便整理笔记。
+
+## 在哪里打开 Atmos Atlas？
+
+<img src="assets/atlas-qr.png" width="180" alt="Atmos Atlas 网站二维码">
+
+> 微信长按识别二维码，打开 GitHub Pages 版
+
+**网站**　<https://jiuwanzhang02-cell.github.io/atmos-atlas/>
+
+**GitHub**　<https://github.com/jiuwanzhang02-cell/atmos-atlas>
+
+如果你也有一类图总是很难找到，欢迎告诉我一个“研究主题＋图件形式”的组合。比如“东亚夏季风＋水汽通量剖面图”。
+
+图库设计参考了 [SCI Figure Gallery](https://github.com/Chutj/sci-figure-gallery)，公式由 [KaTeX](https://katex.org/) 渲染。引用图件时，请核对原论文及单图授权，注明作者、出处、图号、许可和所做修改。
+
+## 每周一，看看有哪些新图
+
+**每周一北京时间上午 9 点**，[周更站点](https://atmos-atlas-zyd.smoky-tune-7022.chatgpt.site/)会自动检索新论文，筛选主题相关、标注清楚、授权明确的图件。遇到没有合适新图的一周，就保留现有内容。
+
+GitHub Pages 展示的是仓库中的版本，目前与周更站点分开维护。想看最近一轮新增的图件，可以直接访问周更站点。
